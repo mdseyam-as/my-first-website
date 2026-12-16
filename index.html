@@ -3,64 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Лев Ветров. Студент направления «Информационные системы и технологии». Картография и полевая звукозапись.">
-  <title>Лев Ветров — Полевые заметки</title>
+  <meta name="description" content="Александр, студент направления ИСТ. Интерактивная модель компьютера, 3D-графика и веб-разработка.">
+  <title>Александр — 3D-графика и веб-разработка</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="studio.js"></script>
 </head>
 <body>
   <header>
-    <strong><svg width="37" height="28" viewBox="0 0 37 28" aria-hidden="true"><path d="M1 22 14 4l8 11 5-7 9 14H1Zm9 0 8-11m-2 11 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Полевые заметки</strong>
-    <a href="#interests">Мои интересы ↓</a>
+    <a class="brand" href="#about"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 38 38"><rect width="38" height="38" fill="#3433d7" rx="9"/><path d="M7 29 16 9h6l9 20h-6l-6-14-6 14Z" fill="white"/><circle cx="19" cy="27" r="3" fill="#ff9573"/></svg>Александр</a>
+    <nav><a href="#about">Обо мне</a><a href="#interests">Интересы</a></nav>
   </header>
   <main>
-    <section class="intro" aria-labelledby="name">
-      <div>
-        <p class="label">Студент БГТУ</p>
-        <h1 id="name">Лев Ветров</h1>
-        <p class="course">09.03.02&nbsp; / &nbsp;Информационные системы и технологии</p>
-        <p class="about">После пар я хожу вдоль Десны с диктофоном. Дома переношу маршрут на карту и отмечаю места, где слышно, как меняется река.</p>
+    <section id="about">
+      <div class="copy">
+        <p class="label">Студент направления ИСТ</p>
+        <h1>Привет, я<br><span>Александр</span></h1>
+        <p class="intro">Изучаю информационные системы и технологии. Мне нравится придумывать объёмные предметы и оживлять их в браузере.</p>
       </div>
       <figure>
-        <svg viewBox="0 0 600 455" role="img" aria-labelledby="art">
-          <title id="art">Оранжевое солнце над излучиной реки, соснами и маленькой лодкой</title>
-          <defs>
-            <clipPath id="frame"><path d="M0 455V200C0-61 600-61 600 200V455Z"/></clipPath>
-            <path id="pine" d="M0 0-5 25-2 23-10 42-5 40-16 62-8 59-21 81-3 78-3 94H3V78L22 82 8 59 16 62 6 39 10 42 3 23 5 25Z"/>
-            <g id="grove"><use href="#pine" transform="translate(0 26) scale(.8)"/><use href="#pine" x="24"/><use href="#pine" transform="translate(45 46) scale(.55)"/><use href="#pine" transform="translate(68 15) scale(.94)"/><use href="#pine" transform="translate(87 35) scale(.72)"/></g>
-            <pattern id="water" width="145" height="18" patternUnits="userSpaceOnUse"><path d="M0 4h52m14 0h18m8 10h52m-94 0h19" stroke="#f8f2d5" stroke-width="2" opacity=".6"/></pattern>
-          </defs>
-          <g clip-path="url(#frame)">
-            <path fill="#f3e7c4" d="M0 0h600v455H0z"/>
-            <circle cx="356" cy="158" r="95" fill="#ed6339"/>
-            <path fill="#bbcb9f" d="M0 130Q89 93 226 175T465 163Q539 120 600 153V290H0Z"/>
-            <path fill="#78a08a" d="M0 160Q84 134 196 194T407 207Q511 187 600 142V302H0Z"/>
-            <path fill="#36776a" d="M0 186Q115 183 211 220T440 219L600 181V280H0Z"/>
-            <path fill="#a2c9b8" d="M0 248h600v207H0Z"/>
-            <path fill="url(#water)" d="M0 248h600v207H0Z"/>
-            <path stroke="#fff1ba" stroke-width="4" d="M304 254h97m-112 9h75m-40 8h64m-49 10h54m-82 10h46m-19 9h41m-50 13h20"/>
-            <g fill="#205348">
-              <use href="#grove" transform="translate(0 147) scale(1.2)"/><use href="#grove" transform="translate(110 180) scale(.78)"/><use href="#grove" transform="translate(190 217) scale(.48)"/>
-              <use href="#grove" transform="translate(440 198) scale(.60)"/><use href="#grove" transform="translate(502 130) scale(1.35)"/>
-              <path d="M0 238 Q145 237 278 271 L0 286ZM600 224Q452 247 388 273L600 279Z"/>
-            </g>
-            <g fill="#103e35">
-              <use href="#grove" transform="translate(10 86) scale(2.04)"/><use href="#pine" transform="translate(518 112) scale(2.0)"/><use href="#pine" transform="translate(575 48) scale(2.8)"/>
-              <path d="M0 255Q125 290 246 328Q161 351 0 354ZM600 239Q491 297 389 321L600 346Z"/>
-              <path d="M0 362Q128 375 276 455H0ZM600 363Q487 393 412 455H600Z"/>
-              <path d="M237 370q55 12 111 0l-20 12h-75Z"/><circle cx="290" cy="349" r="6"/>
-              <path d="M281 373l3-14q7-8 13 0l6 15Z" fill="#e95729"/>
-            </g>
-            <path d="m272 350 43 33m-37-298q12-3 19 7 3-10 15-12m-84 30q12-2 20 7 5-10 16-11m-74-29q15 0 26 12 4-11 21-16" stroke="#143e34" stroke-width="3" fill="none" stroke-linecap="round"/>
-          </g>
-        </svg>
-        <figcaption>Десна &nbsp; / &nbsp; Вечер у воды</figcaption>
+        <div id="model"><img src="computer.png" alt="Модель ретрокомпьютера с объёмным кубом на экране"></div>
+        <figcaption hidden><button type="button" aria-label="Повернуть влево">←</button><span>Поверните модель</span><button type="button" aria-label="Повернуть вправо">→</button></figcaption>
       </figure>
     </section>
     <section id="interests" aria-label="Мои интересы">
-      <article><span>01</span><div><h2>Картография</h2><p>Рисую пешеходные маршруты. Мосты, тропы и спуски к воде помогают свериться с картой даже без GPS.</p></div></article>
-      <article><span>02</span><div><h2>Полевая звукозапись</h2><p>Записываю минуту звука на каждой остановке. Под мостом вода гулко бьётся об опоры, а у берега шуршит в траве.</p></div></article>
+      <article>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m24 3 19 10.5v21L24 45 5 34.5v-21ZM5 13.5 24 24l19-10.5M24 24v21M15 8l19 11v9"/></svg>
+        <div><h2>3D-графика</h2><p>Начинаю с простых форм. Скругляю углы корпуса, подбираю материал клавиш и свет, чтобы у предмета появился характер.</p></div>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m14 13-11 11 11 11m20-22 11 11-11 11M29 5 19 43"/></svg>
+        <div><h2>Веб-разработка</h2><p>Собираю адаптивные страницы. Здесь соединил HTML и CSS с WebGL, чтобы компьютер можно было повернуть мышью или пальцем.</p></div>
+      </article>
     </section>
   </main>
-  <footer><span>Брянск, 2026</span><span>Версия сайта: 1.0</span></footer>
+  <footer><span>Александр / ИСТ</span><span>Версия сайта: 1.0</span></footer>
 </body>
 </html>
